@@ -1,0 +1,10 @@
+id_pinjam,tanggal,nik_masked,hp_masked,kategori_buku,status,denda
+PJ-001,2026-11-02,3275*********001,0812*****890,Sains,Dikembalikan,0
+PJ-002,2026-11-03,3275*********002,0856*****344,Sastra,Dipinjam,0
+PJ-003,2026-11-04,3275*********003,0813*****766,Teknologi,Terlambat,15000
+PJ-004,2026-11-05,3275*********004,0821*****677,Sains,Dikembalikan,0
+PJ-005,2026-11-06,3275*********005,0852*****566,Sejarah,Terlambat,25000
+PJ-006,2026-11-07,3275*********006,0877*****011,Sastra,Dikembalikan,0
+PJ-007,2026-11-08,3275*********007,0813*****788,Teknologi,Dipinjam,0
+PJ-008,2026-11-09,3275*********008,0857*****433,Teknologi,Terlambat,10000
+PJ-009,2026-11-10,3275*********009,0822*****122,Sains,Dipinjam,0
